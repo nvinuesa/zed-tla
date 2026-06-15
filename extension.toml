@@ -1,0 +1,11 @@
+id = "tla-plus"
+name = "TLA+"
+description = "TLA+ language support for Zed, powered by tree-sitter-tlaplus."
+version = "0.1.0"
+schema_version = 1
+authors = ["Nicolas Vinuesa"]
+repository = "https://github.com/nvinuesa/zed-tla"
+
+[grammars.tlaplus]
+repository = "https://github.com/tlaplus-community/tree-sitter-tlaplus"
+commit = "8d10cdee72d48203c546ce17d06e05089611173a"
